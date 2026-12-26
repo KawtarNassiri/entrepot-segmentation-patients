@@ -1,0 +1,8 @@
+service_id,service_nom,categorie_service,tarif_reference_dh
+S01,Cardiologie,Medecine,380
+S02,Endocrinologie,Medecine,320
+S03,Pneumologie,Medecine,350
+S04,Neurologie,Medecine,430
+S05,Orthopedie,Chirurgie,460
+S06,Dermatologie,Medecine,260
+S07,Medecine generale,Medecine,210

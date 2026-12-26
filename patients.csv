@@ -1,0 +1,521 @@
+patient_id,age,sexe,region,maladie_chronique
+P0001,77,M,Marrakech-Safi,Non
+P0002,30,F,Fes-Meknes,Non
+P0003,19,F,Tanger-Tetouan-Al Hoceima,Non
+P0004,62,M,Marrakech-Safi,Non
+P0005,43,M,Casablanca-Settat,Non
+P0006,50,F,Fes-Meknes,Non
+P0007,23,F,Tanger-Tetouan-Al Hoceima,Non
+P0008,43,F,Souss-Massa,Oui
+P0009,63,M,Casablanca-Settat,Non
+P0010,42,M,Rabat-Sale-Kenitra,Non
+P0011,76,F,Casablanca-Settat,Non
+P0012,73,M,,Non
+P0013,67,M,,Non
+P0014,81,M,Casablanca-Settat,Oui
+P0015,68,F,Souss-Massa,Non
+P0016,30,M,Fes-Meknes, oui 
+P0017,78,F,Rabat-Sale-Kenitra,Oui
+P0018,63,F,Fes-Meknes, oui 
+P0019,24,F,Casablanca-Settat,Non
+P0020,38,F,,Non
+P0021,29,M,Fes-Meknes,Non
+P0022,85,F,Fes-Meknes,Non
+P0023,68,F,Fes-Meknes,Oui
+P0024,82,M,Rabat-Sale-Kenitra,Non
+P0025,37,M,Casablanca-Settat,Non
+P0026,62,M,Rabat-Sale-Kenitra,Non
+P0027,60,M,Fes-Meknes, oui 
+P0028,70,M,Tanger-Tetouan-Al Hoceima,Non
+P0029,26,F,Tanger-Tetouan-Al Hoceima,Non
+P0030,54,M,Souss-Massa,Oui
+P0031,63,F,Rabat-Sale-Kenitra,Non
+P0032,75,F,Tanger-Tetouan-Al Hoceima,Non
+P0033,63,M,Souss-Massa,Non
+P0034,49,F,Casablanca-Settat,Non
+P0035,50,M,Casablanca-Settat,Oui
+P0036,41,F,Casablanca-Settat,Non
+P0037,29,F,Fes-Meknes,Non
+P0038,37,F,Fes-Meknes,Non
+P0039,28,F,Casablanca-Settat,Oui
+P0040,33,M,Souss-Massa,Oui
+P0041,77,M,Casablanca-Settat,Oui
+P0042,54,F,Fes-Meknes,Oui
+P0043,24,F,Casablanca-Settat,Non
+P0044,48,F,Fes-Meknes,Non
+P0045,36,F,Casablanca-Settat,Non
+P0046,64,F,Marrakech-Safi,Non
+P0047,76,M,Rabat-Sale-Kenitra,Non
+P0048,18,F,Marrakech-Safi,Oui
+P0049,50,F,Tanger-Tetouan-Al Hoceima,Oui
+P0050,49,F,Rabat-Sale-Kenitra,Non
+P0051,87,F,Souss-Massa,Oui
+P0052,43,M,,Oui
+P0053,29,F,Rabat-Sale-Kenitra,Non
+P0054,31,M,Casablanca-Settat,Oui
+P0055,51,M,Casablanca-Settat,Oui
+P0056,59,F,Casablanca-Settat,Non
+P0057,40,F,Tanger-Tetouan-Al Hoceima,Non
+P0058,48,F,,Non
+P0059,64,F,Marrakech-Safi,Non
+P0060,38,F,Marrakech-Safi,Non
+P0061,85,M,Marrakech-Safi,Non
+P0062,32,M,Rabat-Sale-Kenitra,Non
+P0063,83,F,Casablanca-Settat,Oui
+P0064,79,M,Casablanca-Settat,Non
+P0065,84,F,Fes-Meknes,Non
+P0066,73,M,Tanger-Tetouan-Al Hoceima,Non
+P0067,55,F,Rabat-Sale-Kenitra,Oui
+P0068,60,F,Rabat-Sale-Kenitra,Oui
+P0069,32,M,Tanger-Tetouan-Al Hoceima,Non
+P0070,42,M,Casablanca-Settat,Non
+P0071,50,F,Marrakech-Safi, oui 
+P0072,84,M,Souss-Massa,Non
+P0073,73,F,Rabat-Sale-Kenitra,Oui
+P0074,57,M,Casablanca-Settat,Non
+P0075,59,M,Rabat-Sale-Kenitra,Non
+P0076,48,F,Marrakech-Safi,Non
+P0077,47,M,Tanger-Tetouan-Al Hoceima,Non
+P0078,81,F,Fes-Meknes,Non
+P0079,18,M,Rabat-Sale-Kenitra,Oui
+P0080,40,M,Rabat-Sale-Kenitra,Oui
+P0081,46,M,Marrakech-Safi,Non
+P0082,66,M,,Non
+P0083,46,F,Casablanca-Settat,Non
+P0084,39,M,Marrakech-Safi,Non
+P0085,23,M,Fes-Meknes,Non
+P0086,36,F,Casablanca-Settat,Non
+P0087,25,F,Fes-Meknes,Oui
+P0088,67,F,Casablanca-Settat,Non
+P0089,47,F,Casablanca-Settat,Non
+P0090,33,M,Marrakech-Safi,Non
+P0091,55,F,Fes-Meknes,Oui
+P0092,52,M,Marrakech-Safi,Non
+P0093,51,F,Marrakech-Safi,Oui
+P0094,58,F,Casablanca-Settat,Oui
+P0095,61,F,Marrakech-Safi,Non
+P0096,31,M,Rabat-Sale-Kenitra,Non
+P0097,28,F,Casablanca-Settat,Oui
+P0098,69,F,Fes-Meknes,Non
+P0099,86,F,Casablanca-Settat,Non
+P0100,56,F,Rabat-Sale-Kenitra,Non
+P0101,49,M,Rabat-Sale-Kenitra,Non
+P0102,61,F,Marrakech-Safi,Non
+P0103,20,M,Tanger-Tetouan-Al Hoceima,Non
+P0104,44,M,Fes-Meknes,Oui
+P0105,43,M,Casablanca-Settat,Non
+P0106,47,F,Casablanca-Settat,Oui
+P0107,70,M,Rabat-Sale-Kenitra,Oui
+P0108,52,F,Rabat-Sale-Kenitra,Oui
+P0109,77,M,Fes-Meknes,Non
+P0110,50,F,Marrakech-Safi,Non
+P0111,20,F,Rabat-Sale-Kenitra,Oui
+P0112,65,F,Marrakech-Safi,Non
+P0113,73,M,Rabat-Sale-Kenitra,Oui
+P0114,58,F,Tanger-Tetouan-Al Hoceima,Non
+P0115,83,M,Fes-Meknes,Non
+P0116,47,F,Fes-Meknes,Oui
+P0117,73,M,Souss-Massa,Non
+P0118,18,F,Marrakech-Safi,Non
+P0119,20,F,Marrakech-Safi,Non
+P0120,73,M,Fes-Meknes,Oui
+P0121,79,F,Marrakech-Safi,Oui
+P0122,54,F,Souss-Massa,Non
+P0123,70,F,Rabat-Sale-Kenitra,Non
+P0124,40,F,Rabat-Sale-Kenitra,Non
+P0125,68,F,Casablanca-Settat,Non
+P0126,52,F,Souss-Massa,Non
+P0127,39,F,Casablanca-Settat,Non
+P0128,24,M,Tanger-Tetouan-Al Hoceima,Non
+P0129,30,M,Rabat-Sale-Kenitra,Non
+P0130,81,F,Souss-Massa,Non
+P0131,49,M,Casablanca-Settat,Oui
+P0132,87,F,Casablanca-Settat,Non
+P0133,42,M,Fes-Meknes, oui 
+P0134,22,F,Rabat-Sale-Kenitra,Oui
+P0135,35,M,Rabat-Sale-Kenitra,Oui
+P0136,43,M,Casablanca-Settat,Oui
+P0137,67,F,Casablanca-Settat,Non
+P0138,69,M,Tanger-Tetouan-Al Hoceima,Oui
+P0139,69,M,Marrakech-Safi,Non
+P0140,39,M,Fes-Meknes,Oui
+P0141,44,F,Rabat-Sale-Kenitra,Oui
+P0142,57,F,Rabat-Sale-Kenitra,Oui
+P0143,60,F,Tanger-Tetouan-Al Hoceima,Oui
+P0144,47,F,Tanger-Tetouan-Al Hoceima,Non
+P0145,31,F,Marrakech-Safi,Non
+P0146,72,M,Marrakech-Safi,Non
+P0147,54,F,Casablanca-Settat,Non
+P0148,85,M,Rabat-Sale-Kenitra,Non
+P0149,84,F,Marrakech-Safi,Non
+P0150,80,M,Rabat-Sale-Kenitra,Non
+P0151,85,F,Casablanca-Settat,Non
+P0152,61,M,Fes-Meknes,Non
+P0153,38,M,Casablanca-Settat,Non
+P0154,29,M,,Oui
+P0155,25,F,Casablanca-Settat,Oui
+P0156,84,F,Fes-Meknes,Non
+P0157,36,M,Rabat-Sale-Kenitra, oui 
+P0158,19,M,Fes-Meknes,Non
+P0159,20,F,Rabat-Sale-Kenitra,Non
+P0160,38,M,Rabat-Sale-Kenitra,Oui
+P0161,86,F,Marrakech-Safi,Non
+P0162,37,F,Souss-Massa,Oui
+P0163,25,M,Marrakech-Safi,Non
+P0164,65,M,Casablanca-Settat,Non
+P0165,22,F,Casablanca-Settat,Non
+P0166,52,F,Casablanca-Settat,Oui
+P0167,24,F,Rabat-Sale-Kenitra, oui 
+P0168,24,F,Casablanca-Settat,Oui
+P0169,43,M,Souss-Massa,Non
+P0170,18,M,Casablanca-Settat,Oui
+P0171,77,M,Rabat-Sale-Kenitra,Non
+P0172,60,F,Casablanca-Settat,Non
+P0173,83,F,Casablanca-Settat,Oui
+P0174,52,M,Marrakech-Safi,Oui
+P0175,56,F,Rabat-Sale-Kenitra,Non
+P0176,60,F,Casablanca-Settat,Non
+P0177,50,M,,Non
+P0178,57,F,Souss-Massa,Non
+P0179,58,F,Casablanca-Settat,Non
+P0180,80,F,,Oui
+P0181,39,M,Fes-Meknes,Non
+P0182,82,F,Rabat-Sale-Kenitra,Oui
+P0183,30,M,Casablanca-Settat,Non
+P0184,31,F,Casablanca-Settat,Oui
+P0185,35,F,Souss-Massa,Non
+P0186,83,F,Fes-Meknes,Oui
+P0187,35,M,Rabat-Sale-Kenitra,Oui
+P0188,73,F,Casablanca-Settat,Non
+P0189,58,M,Tanger-Tetouan-Al Hoceima,Non
+P0190,62,M,Rabat-Sale-Kenitra, oui 
+P0191,23,M,Rabat-Sale-Kenitra,Non
+P0192,64,F,,Non
+P0193,22,F,Fes-Meknes,Non
+P0194,56,M,Casablanca-Settat,Non
+P0195,73,F,Marrakech-Safi,Oui
+P0196,82,F,Rabat-Sale-Kenitra,Non
+P0197,87,M,Souss-Massa,Oui
+P0198,34,M,Rabat-Sale-Kenitra,Non
+P0199,71,F,Casablanca-Settat,Non
+P0200,59,F,Marrakech-Safi, oui 
+P0201,69,M,Tanger-Tetouan-Al Hoceima,Oui
+P0202,74,M,Marrakech-Safi,Non
+P0203,51,M,Marrakech-Safi,Non
+P0204,27,F,Casablanca-Settat,Non
+P0205,73,F,Casablanca-Settat,Non
+P0206,61,F,Fes-Meknes,Oui
+P0207,27,F,Casablanca-Settat,Non
+P0208,46,M,Souss-Massa,Oui
+P0209,28,F,Souss-Massa,Non
+P0210,71,F,Marrakech-Safi,Oui
+P0211,41,F,Casablanca-Settat,Oui
+P0212,22,M,Souss-Massa,Non
+P0213,37,F,Fes-Meknes,Non
+P0214,60,M,Fes-Meknes,Non
+P0215,59,F,Casablanca-Settat,Oui
+P0216,77,M,Marrakech-Safi,Oui
+P0217,43,M,Fes-Meknes,Non
+P0218,61,M,Casablanca-Settat,Non
+P0219,84,F,Casablanca-Settat,Oui
+P0220,40,M,Rabat-Sale-Kenitra,Non
+P0221,20,F,Fes-Meknes,Oui
+P0222,63,F,Casablanca-Settat,Oui
+P0223,60,F,Fes-Meknes,Non
+P0224,41,F,Marrakech-Safi,Non
+P0225,57,F,,Non
+P0226,64,M,Casablanca-Settat,Non
+P0227,75,F,Souss-Massa,Non
+P0228,26,F,Casablanca-Settat,Non
+P0229,50,M,Tanger-Tetouan-Al Hoceima,Non
+P0230,37,F,Casablanca-Settat,Non
+P0231,41,M,Fes-Meknes,Non
+P0232,20,F,Casablanca-Settat,Non
+P0233,47,M,Rabat-Sale-Kenitra,Non
+P0234,23,M,Tanger-Tetouan-Al Hoceima,Oui
+P0235,82,M,Rabat-Sale-Kenitra,Non
+P0236,56,M,Marrakech-Safi,Oui
+P0237,47,M,Marrakech-Safi,Oui
+P0238,34,F,Casablanca-Settat,Non
+P0239,83,F,Fes-Meknes,Non
+P0240,54,F,Souss-Massa,Oui
+P0241,87,M,Rabat-Sale-Kenitra,Non
+P0242,64,F,Tanger-Tetouan-Al Hoceima,Non
+P0243,87,M,Casablanca-Settat,Oui
+P0244,79,F,Marrakech-Safi,Non
+P0245,69,F,Casablanca-Settat,Oui
+P0246,42,F,Casablanca-Settat,Non
+P0247,72,F,Marrakech-Safi,Non
+P0248,40,F,Casablanca-Settat,Non
+P0249,78,F,,Oui
+P0250,39,M,Fes-Meknes,Oui
+P0251,23,F,Casablanca-Settat,Oui
+P0252,26,F,Marrakech-Safi,Non
+P0253,49,M,Casablanca-Settat,Oui
+P0254,64,F,Marrakech-Safi,Non
+P0255,38,M,Tanger-Tetouan-Al Hoceima,Non
+P0256,75,M,Fes-Meknes,Oui
+P0257,35,F,Casablanca-Settat,Oui
+P0258,51,M,Casablanca-Settat,Oui
+P0259,41,M,Marrakech-Safi,Non
+P0260,57,F,Casablanca-Settat,Oui
+P0261,31,M,Souss-Massa,Oui
+P0262,85,M,Marrakech-Safi,Non
+P0263,82,M,Marrakech-Safi,Oui
+P0264,66,M,Fes-Meknes,Non
+P0265,55,F,Tanger-Tetouan-Al Hoceima,Oui
+P0266,70,M,Rabat-Sale-Kenitra,Non
+P0267,50,M,Marrakech-Safi,Non
+P0268,80,M,Casablanca-Settat,Oui
+P0269,22,F,Souss-Massa, oui 
+P0270,33,M,Tanger-Tetouan-Al Hoceima,Oui
+P0271,49,M,Casablanca-Settat,Non
+P0272,63,M,Rabat-Sale-Kenitra,Non
+P0273,67,F,Tanger-Tetouan-Al Hoceima,Oui
+P0274,68,M,Marrakech-Safi,Non
+P0275,83,M,Rabat-Sale-Kenitra,Non
+P0276,76,F,Rabat-Sale-Kenitra,Non
+P0277,82,M,Marrakech-Safi,Non
+P0278,42,F,Marrakech-Safi,Oui
+P0279,66,M,Casablanca-Settat,Non
+P0280,66,M,Rabat-Sale-Kenitra,Non
+P0281,60,M,Tanger-Tetouan-Al Hoceima,Non
+P0282,60,M,Tanger-Tetouan-Al Hoceima,Non
+P0283,54,M,Fes-Meknes,Non
+P0284,46,F,Fes-Meknes,Non
+P0285,27,M,Marrakech-Safi,Non
+P0286,25,M,Tanger-Tetouan-Al Hoceima,Oui
+P0287,18,F,Rabat-Sale-Kenitra,Non
+P0288,42,F,Casablanca-Settat,Non
+P0289,44,F,Casablanca-Settat,Non
+P0290,85,M,Marrakech-Safi,Non
+P0291,34,M,Casablanca-Settat,Non
+P0292,33,F,Tanger-Tetouan-Al Hoceima,Non
+P0293,21,F,Casablanca-Settat,Oui
+P0294,25,M,Fes-Meknes,Non
+P0295,64,M,Rabat-Sale-Kenitra,Non
+P0296,43,M,,Non
+P0297,61,M,Rabat-Sale-Kenitra,Non
+P0298,25,F,Casablanca-Settat,Oui
+P0299,71,F,Casablanca-Settat,Non
+P0300,36,F,,Non
+P0301,22,M,,Non
+P0302,82,F,Rabat-Sale-Kenitra,Oui
+P0303,43,F,Marrakech-Safi,Oui
+P0304,40,M,Casablanca-Settat,Non
+P0305,21,F,Casablanca-Settat,Oui
+P0306,59,F,Marrakech-Safi,Non
+P0307,37,M,Rabat-Sale-Kenitra,Non
+P0308,34,M,Casablanca-Settat,Non
+P0309,65,M,Casablanca-Settat,Oui
+P0310,64,M,Fes-Meknes,Non
+P0311,28,M,Souss-Massa,Non
+P0312,26,M,Rabat-Sale-Kenitra,Non
+P0313,34,M,Rabat-Sale-Kenitra,Non
+P0314,73,M,Casablanca-Settat,Non
+P0315,36,F,Casablanca-Settat,Non
+P0316,47,F,Rabat-Sale-Kenitra,Non
+P0317,26,F,Tanger-Tetouan-Al Hoceima,Oui
+P0318,30,F,Casablanca-Settat, oui 
+P0319,64,F,Fes-Meknes,Non
+P0320,71,M,Casablanca-Settat,Non
+P0321,78,M,Marrakech-Safi, oui 
+P0322,56,F,Fes-Meknes,Non
+P0323,37,F,Rabat-Sale-Kenitra,Oui
+P0324,48,M,Tanger-Tetouan-Al Hoceima,Non
+P0325,28,F,Fes-Meknes,Non
+P0326,34,M,Marrakech-Safi,Non
+P0327,51,F,Rabat-Sale-Kenitra,Oui
+P0328,72,M,Casablanca-Settat,Non
+P0329,36,F,Marrakech-Safi,Non
+P0330,43,F,Casablanca-Settat,Non
+P0331,20,F,Tanger-Tetouan-Al Hoceima,Non
+P0332,21,M,Tanger-Tetouan-Al Hoceima,Oui
+P0333,56,M,Rabat-Sale-Kenitra,Oui
+P0334,85,F,Marrakech-Safi,Oui
+P0335,58,F,Fes-Meknes,Oui
+P0336,20,F,Rabat-Sale-Kenitra,Non
+P0337,58,M,Casablanca-Settat,Non
+P0338,26,F,Rabat-Sale-Kenitra,Non
+P0339,66,M,Rabat-Sale-Kenitra,Oui
+P0340,50,F,Fes-Meknes,Non
+P0341,43,F,Marrakech-Safi,Non
+P0342,32,M,Casablanca-Settat,Oui
+P0343,30,F,Souss-Massa,Non
+P0344,41,F,,Oui
+P0345,49,M,Casablanca-Settat,Oui
+P0346,57,F,Casablanca-Settat,Non
+P0347,66,M,,Non
+P0348,85,F,Souss-Massa,Non
+P0349,20,M,Marrakech-Safi,Non
+P0350,83,M,Rabat-Sale-Kenitra,Non
+P0351,57,M,Tanger-Tetouan-Al Hoceima,Oui
+P0352,23,F,Souss-Massa, oui 
+P0353,78,M,Marrakech-Safi,Non
+P0354,77,M,Fes-Meknes,Non
+P0355,38,M,Souss-Massa,Oui
+P0356,29,M,Casablanca-Settat,Non
+P0357,39,F,Marrakech-Safi,Oui
+P0358,74,M,Marrakech-Safi,Non
+P0359,82,F,Marrakech-Safi,Non
+P0360,38,F,Casablanca-Settat,Oui
+P0361,51,M,Casablanca-Settat,Non
+P0362,68,M,Tanger-Tetouan-Al Hoceima, oui 
+P0363,30,M,Tanger-Tetouan-Al Hoceima, oui 
+P0364,68,F,Casablanca-Settat,Oui
+P0365,33,M,Fes-Meknes,Non
+P0366,77,M,Fes-Meknes,Non
+P0367,27,F,Rabat-Sale-Kenitra,Non
+P0368,86,M,Rabat-Sale-Kenitra,Oui
+P0369,68,M,Rabat-Sale-Kenitra,Non
+P0370,37,F,Fes-Meknes,Non
+P0371,74,F,Rabat-Sale-Kenitra,Oui
+P0372,61,M,Marrakech-Safi,Non
+P0373,51,M,Fes-Meknes,Non
+P0374,69,M,Souss-Massa,Oui
+P0375,66,M,Marrakech-Safi,Non
+P0376,23,M,Casablanca-Settat,Non
+P0377,34,M,Casablanca-Settat,Oui
+P0378,64,M,Marrakech-Safi,Non
+P0379,46,F,Casablanca-Settat,Oui
+P0380,40,F,Rabat-Sale-Kenitra,Non
+P0381,56,M,Casablanca-Settat,Non
+P0382,29,F,Casablanca-Settat,Non
+P0383,86,F,Casablanca-Settat,Non
+P0384,56,F,Casablanca-Settat,Oui
+P0385,18,F,Casablanca-Settat,Oui
+P0386,50,M,Souss-Massa,Non
+P0387,70,M,Rabat-Sale-Kenitra,Non
+P0388,58,F,Souss-Massa,Non
+P0389,53,M,Casablanca-Settat,Oui
+P0390,62,F,Marrakech-Safi,Oui
+P0391,19,M,,Non
+P0392,52,M,Marrakech-Safi,Non
+P0393,46,F,Tanger-Tetouan-Al Hoceima,Oui
+P0394,81,F,Rabat-Sale-Kenitra,Oui
+P0395,58,M,Marrakech-Safi,Non
+P0396,30,F,Casablanca-Settat,Non
+P0397,77,M,Fes-Meknes,Non
+P0398,38,M,Marrakech-Safi,Non
+P0399,87,M,Casablanca-Settat,Oui
+P0400,42,M,,Non
+P0401,77,F,Casablanca-Settat,Oui
+P0402,72,M,Fes-Meknes,Non
+P0403,68,F,Rabat-Sale-Kenitra,Non
+P0404,63,F,Rabat-Sale-Kenitra,Oui
+P0405,19,M,Marrakech-Safi,Non
+P0406,32,F,Rabat-Sale-Kenitra,Oui
+P0407,79,F,Souss-Massa,Non
+P0408,70,M,Fes-Meknes,Oui
+P0409,50,M,Marrakech-Safi,Non
+P0410,72,F,Casablanca-Settat,Non
+P0411,63,M,Rabat-Sale-Kenitra,Oui
+P0412,71,M,Rabat-Sale-Kenitra,Non
+P0413,55,M,Fes-Meknes,Non
+P0414,23,M,Casablanca-Settat, oui 
+P0415,46,F,Casablanca-Settat,Non
+P0416,32,F,Fes-Meknes,Non
+P0417,78,F,Rabat-Sale-Kenitra,Non
+P0418,80,F,Casablanca-Settat,Non
+P0419,32,F,Casablanca-Settat,Oui
+P0420,79,F,Casablanca-Settat,Oui
+P0421,41,F,Rabat-Sale-Kenitra,Non
+P0422,32,F,Rabat-Sale-Kenitra,Non
+P0423,37,M,Souss-Massa,Non
+P0424,56,M,Marrakech-Safi,Non
+P0425,34,M,Casablanca-Settat,Oui
+P0426,36,M,Marrakech-Safi,Non
+P0427,66,M,Casablanca-Settat,Non
+P0428,47,F,Fes-Meknes,Oui
+P0429,66,M,Rabat-Sale-Kenitra,Non
+P0430,19,M,Marrakech-Safi,Non
+P0431,24,F,Souss-Massa,Oui
+P0432,37,M,Souss-Massa,Oui
+P0433,43,M,Marrakech-Safi,Oui
+P0434,36,F,,Non
+P0435,45,M,Casablanca-Settat,Non
+P0436,82,M,Casablanca-Settat,Non
+P0437,50,M,Casablanca-Settat,Non
+P0438,59,F,Casablanca-Settat,Non
+P0439,73,M,Tanger-Tetouan-Al Hoceima,Oui
+P0440,30,M,Casablanca-Settat,Non
+P0441,28,F,Rabat-Sale-Kenitra,Non
+P0442,47,F,Tanger-Tetouan-Al Hoceima,Non
+P0443,61,M,Fes-Meknes,Non
+P0444,52,F,Rabat-Sale-Kenitra,Non
+P0445,26,F,Rabat-Sale-Kenitra,Oui
+P0446,62,F,Marrakech-Safi,Non
+P0447,82,F,Fes-Meknes,Non
+P0448,55,M,Casablanca-Settat,Non
+P0449,80,F,Fes-Meknes,Non
+P0450,47,F,Casablanca-Settat,Oui
+P0451,46,F,Marrakech-Safi,Oui
+P0452,39,M,Souss-Massa,Non
+P0453,54,F,Casablanca-Settat,Non
+P0454,58,M,Fes-Meknes,Non
+P0455,25,F,Rabat-Sale-Kenitra,Non
+P0456,86,F,Casablanca-Settat,Non
+P0457,28,M,Rabat-Sale-Kenitra,Non
+P0458,56,M,Casablanca-Settat,Non
+P0459,39,M,Rabat-Sale-Kenitra,Oui
+P0460,80,F,Marrakech-Safi,Non
+P0461,63,M,Fes-Meknes,Oui
+P0462,19,M,Fes-Meknes,Non
+P0463,19,M,Tanger-Tetouan-Al Hoceima,Non
+P0464,32,M,Rabat-Sale-Kenitra,Oui
+P0465,75,M,Tanger-Tetouan-Al Hoceima,Non
+P0466,78,M,Tanger-Tetouan-Al Hoceima,Non
+P0467,56,M,Rabat-Sale-Kenitra,Oui
+P0468,57,M,Casablanca-Settat,Oui
+P0469,63,M,Rabat-Sale-Kenitra,Oui
+P0470,52,F,Fes-Meknes,Non
+P0471,53,F,Marrakech-Safi,Non
+P0472,43,M,Casablanca-Settat,Oui
+P0473,52,M,Tanger-Tetouan-Al Hoceima,Oui
+P0474,38,F,Marrakech-Safi,Oui
+P0475,70,F,Casablanca-Settat,Non
+P0476,65,F,Tanger-Tetouan-Al Hoceima,Oui
+P0477,68,F,Rabat-Sale-Kenitra,Non
+P0478,43,M,Rabat-Sale-Kenitra,Non
+P0479,45,M,Rabat-Sale-Kenitra,Non
+P0480,48,F,Marrakech-Safi,Oui
+P0481,60,M,Souss-Massa,Oui
+P0482,72,F,Marrakech-Safi,Oui
+P0483,18,M,Casablanca-Settat,Non
+P0484,84,F,Rabat-Sale-Kenitra,Oui
+P0485,78,M,Casablanca-Settat,Oui
+P0486,87,F,Rabat-Sale-Kenitra,Non
+P0487,37,M,Fes-Meknes,Non
+P0488,51,F,Rabat-Sale-Kenitra,Non
+P0489,56,F,Fes-Meknes,Non
+P0490,27,M,Rabat-Sale-Kenitra,Oui
+P0491,43,M,Marrakech-Safi,Non
+P0492,19,F,Casablanca-Settat,Non
+P0493,26,M,Casablanca-Settat,Oui
+P0494,52,F,Rabat-Sale-Kenitra,Non
+P0495,40,F,Tanger-Tetouan-Al Hoceima,Non
+P0496,23,F,Fes-Meknes,Non
+P0497,76,M,Casablanca-Settat,Non
+P0498,26,M,Casablanca-Settat,Non
+P0499,34,M,Casablanca-Settat,Oui
+P0500,34,M,Marrakech-Safi,Non
+P0501,54,M,Souss-Massa,Non
+P0502,87,M,Marrakech-Safi,Oui
+P0503,19,F,Fes-Meknes,Non
+P0504,29,M,Rabat-Sale-Kenitra,Non
+P0505,41,M,Fes-Meknes,Non
+P0506,25,F,Rabat-Sale-Kenitra,Non
+P0507,18,F,Fes-Meknes,Non
+P0508,82,M,,Non
+P0509,33,F,Fes-Meknes,Oui
+P0510,61,M,Casablanca-Settat,Oui
+P0511,79,M,Rabat-Sale-Kenitra,Non
+P0512,69,M,Casablanca-Settat,Non
+P0513,20,M,Rabat-Sale-Kenitra,Non
+P0514,42,F,Casablanca-Settat,Non
+P0515,21,F,Marrakech-Safi,Non
+P0516,83,M,Marrakech-Safi,Non
+P0517,50,M,Casablanca-Settat,Oui
+P0518,86,M,Fes-Meknes,Non
+P0519,46,M,Marrakech-Safi,Non
+P0520,57,M,Souss-Massa,Non
